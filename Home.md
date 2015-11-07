@@ -84,7 +84,7 @@ convolution: http://practical-neuroimaging.github.io/on_convolution.html)
 5. Project-related questions will be asked on Gitter. 
 
 
-Task Assignment: 
+####Task Assignment: 
 
 -Zeyu is responsible for making weekly plans, and assign tasks. Will be helping
 with other teammates with code writing or reviewing as well as slides making.  
