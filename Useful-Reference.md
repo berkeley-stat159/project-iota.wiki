@@ -7,3 +7,5 @@ http://sebastianraschka.com/Articles/2014_pca_step_by_step.html
 
 -Bonferroni Correction (for doing t test many times)
 http://www.brainvoyager.com/bvqx/doc/UsersGuide/StatisticalAnalysis/TheMultipleComparisonsProblem.html
+
+http://cogprints.org/6193/1/fMRI_intro.pdf
